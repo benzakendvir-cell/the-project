@@ -1,0 +1,133 @@
+body {
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+    background-image: url(https://images.pexels.com/photos/1029624/pexels-photo-1029624.jpeg);
+
+}
+.logo {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 100px;
+    height: auto;
+    z-index: 1000;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    height: 65px;
+    background-color: #343030;
+    border-bottom: 1px solid #444;
+    margin-top: 65px;
+
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Arial;
+}
+
+.navbar a:hover {
+    color: orange;
+}
+h1 {
+    font-size: 50px;
+    color: solid #8a8888;
+    text-shadow: 2px 2px 4px #888888;
+
+}
+h2 {
+    font-size: 40px;
+    color: rgb(81, 232, 26);
+    text-shadow: 2px 2px 4px #000000;
+    text-align: center;
+}
+h3 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+
+    text-shadow: 2px 2px 4px #000000;
+position: absolute;
+    bottom: 0;
+    left: 0px;
+}
+.opening-hours {
+    border: medium solid black;
+  
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    width: 400px;
+    border-collapse: collapse;
+    text-align: center;
+}
+.elephantBR {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnAgSwjK5850DeOAcrS5RqmGY4vNn2Bfwvx4N4H39FZ_OKdvuVnmxxM18tlgHh88hwkYvAE3IMo5qbclRmEQilPdfDseVrCb57wPvwRx7RHQ&s=10");
+        background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.baboonBR {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDmQD7FQJfQ2DRZQncOD9UKLaZJ6SIFWJ8Yg1E-i6Qd6pE63cH166MUXKGgA9PnKmTvB6tD_uOA_yYgRXb97y7K5JrlsoMceDU7Kk2p_MtgA&s=10");
+        background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.lionBR {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtxIYnedyJ1Yc5BqbOIxJ43l8ewPHrfXhzpLOJzTE56Q&s=10");
+        background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}    
+.duck {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 120px;
+    height: 80px;
+    cursor: pointer;
+  .body {
+    width: 80px;
+    height: 50px;
+    background: yellow;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+  }
+  .head {
+    width: 40px;
+    height: 40px;
+    background: yellow;
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    left: 0;
+  }
+  .beak {
+    width: 20px;
+    height: 10px;
+    background: orange;
+    position: absolute;
+    top: 25px;
+    left: -15px;
+    border-radius: 5px;
+  }
+  .eye {
+    width: 5px;
+    height: 5px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 15px;
+    left: 10px;
+  }}
